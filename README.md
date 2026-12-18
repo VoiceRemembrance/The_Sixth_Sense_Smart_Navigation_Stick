@@ -31,21 +31,11 @@ See [`Working_Model.md`](Working_Model.md) for the detailed working principle, c
 
 ## Limitations and Safety
 
-This is an educational prototype, not a certified mobility aid. Its single forward-facing sensor has limited coverage and does not reliably detect stairs, holes or drop-offs, identify objects, or provide directional guidance. A missing ultrasonic echo does not mean the path is clear.
-
-Use and test the prototype only in a controlled environment. It must not replace a white cane, guide dog or established mobility techniques.
+This is an educational prototype, not a certified mobility aid. It has not been clinically evaluated or certified for safe navigation. Its single forward-facing sensor has limited coverage and does not reliably detect stairs, holes or drop-offs, identify objects, or provide directional guidance. A missing ultrasonic echo does not mean the path is clear.
 
 ## Future Scope
 
 Possible improvements include additional sensors, vibration alerts, directional guidance, GPS/mobile connectivity and camera-based object recognition. These features are **not implemented** in the current prototype.
-
-## Demonstration
-
-Add the project demonstration video link here when available.
-
-## Disclaimer
-
-This project is intended for educational and demonstration purposes only. It has not been clinically evaluated or certified for safe navigation.
 
 ## Project Photos
 
