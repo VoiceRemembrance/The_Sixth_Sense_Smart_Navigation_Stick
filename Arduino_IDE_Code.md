@@ -14,7 +14,7 @@ const int echoPin = 4;
 const int buzzerPin = 8;
 
 // Obstacle detection threshold in centimetres
-const int detectionDistance = 100;
+const int detectionDistance = 50;
 
 float distance;
 unsigned long duration;
@@ -103,13 +103,13 @@ void loop() {
 
 ## Adjusting the detection threshold
 
-The current threshold is 100 cm:
+The current threshold is 50 cm:
 
 ``` cpp
-const int detectionDistance = 100;
+const int detectionDistance = 50;
 ```
 
-Change `100` to another distance in centimetres if required. For
+Change `50` to another distance in centimetres if required. For
 example, `150` sets the buzzer activation threshold to 150 cm.
 
 
