@@ -135,20 +135,7 @@ limited runtime; it is suitable only for a short demonstration if it can
 supply the required current. - Do not connect a battery with unknown
 voltage or polarity.
 
-## 4. Complete Connection Summary
-
-  Component         Pin / wire     Arduino UNO pin
-  ----------------- -------------- -----------------
-  HC-SR04           VCC            5V
-  HC-SR04           GND            GND
-  HC-SR04           TRIG           D2
-  HC-SR04           ECHO           D4
-  Active buzzer     Positive (+)   D8
-  Active buzzer     Negative (-)   GND
-  9V battery clip   Positive (+)   VIN
-  9V battery clip   Negative (-)   GND
-
-## 5. Testing Procedure
+## 4. Testing Procedure
 
 1.  Inspect all connections and check for short circuits.
 2.  Connect the Arduino to the computer by USB for programming and
@@ -162,8 +149,8 @@ voltage or polarity.
     switches off.
 8.  For battery operation, disconnect USB and connect the correctly
     wired battery to VIN and GND.
-
-## 6. Important Limitations
+    
+## 5. Important Limitations
 
 -   One sensor detects only within its effective field of view.
 -   The HC-SR04's advertised maximum range is not guaranteed for every
