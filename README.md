@@ -2,14 +2,6 @@
 
 An Arduino UNO-based assistive prototype that uses an ultrasonic sensor to detect nearby obstacles and alerts the user with a buzzer.
 
-## Project Photos
-
-![Project photo 1](images/Image%201.jpeg)
-![Project photo 2](images/Image%202.jpeg)
-![Project photo 3](images/Image%203.jpeg)
-![Project photo 4](images/Image%204.jpeg)
-![Project photo 5](images/Image%205.jpeg)
-
 ## How It Works
 
 The HC-SR04 ultrasonic sensor sends sound waves and detects their returning echo. The Arduino calculates the approximate distance and compares it with the programmed threshold. When an obstacle is detected within **100 cm**, the buzzer turns on; otherwise, it remains off.
@@ -54,3 +46,7 @@ Add the project demonstration video link here when available.
 ## Disclaimer
 
 This project is intended for educational and demonstration purposes only. It has not been clinically evaluated or certified for safe navigation.
+
+## Project Photos
+
+For project photographs, please refer to the `images/` folder in this repository. To keep the README concise and uncluttered, the photographs are provided separately rather than displayed here.
