@@ -17,7 +17,7 @@ The HC-SR04 ultrasonic sensor sends sound waves and detects their returning echo
 
 ## Software
 
-The Arduino program is provided in [`Arduino IDE Code.md`](Arduino%20IDE%20Code.md).
+The Arduino program is provided in [`Arduino_IDE_Code.md`](Arduino_IDE_Code.md).
 
 1. Open the code file and copy the sketch into the Arduino IDE.
 2. Connect the Arduino UNO to a computer using a USB cable.
