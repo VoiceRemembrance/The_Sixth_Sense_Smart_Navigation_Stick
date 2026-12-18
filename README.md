@@ -12,8 +12,8 @@ The HC-SR04 ultrasonic sensor sends sound waves and detects their returning echo
 - HC-SR04 ultrasonic sensor
 - Active buzzer
 - 9V battery and battery clip
-- Jumper wires
-- Walking stick or support structure
+- Male to Female Jumper wires
+- Walking stick 
 
 ## Software
 
