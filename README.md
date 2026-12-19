@@ -29,6 +29,10 @@ The Arduino program is provided in [`Arduino_IDE_Code.md`](Arduino_IDE_Code.md).
 
 See [`Working_Model.md`](Working_Model.md) for the detailed working principle, component list, pin connections, testing steps and important safety information.
 
+## Cost
+
+The estimated cost of developing our Smart Navigation Stick prototype is approximately ₹750, making it a cost-effective alternative to commercially available smart navigation sticks, which typically range from ₹3,000 to ₹15,000. Our project aims to demonstrate the basic functionality of ultrasonic obstacle detection and audible alerts at a significantly lower cost, making the concept more affordable, accessible and can be assembled easily.
+
 ## Limitations and Safety
 
 This is an educational prototype, not a certified mobility aid. It has not been clinically evaluated or certified for safe navigation. Its single forward-facing sensor has limited coverage and does not reliably detect stairs, holes or drop-offs, identify objects, or provide directional guidance. A missing ultrasonic echo does not mean the path is clear.
